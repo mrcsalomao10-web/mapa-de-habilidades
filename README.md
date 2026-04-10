@@ -1,4 +1,6 @@
-🧠 MAPA DE HABILIDADES – RESUMO GERAL
+🧠 MAPA DE HABILIDADES 
+
+O Mapa de Habilidades é uma ferramenta que organiza e identifica suas competências técnicas, comportamentais e criativas. Ele serve para trazer clareza sobre seus pontos fortes e como podem ser aplicados no mercado. Seu objetivo é alinhar suas habilidades com oportunidades reais de trabalho e renda. Também ajuda a definir um posicionamento profissional mais estratégico. Com isso, facilita a tomada de decisões e o crescimento da sua carreira.
 
 📊 ETAPA 1 – INVENTÁRIO DE HABILIDADES
 
